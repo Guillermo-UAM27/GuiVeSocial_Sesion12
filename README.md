@@ -30,20 +30,4 @@ Implementacion de una app social en Android Jetpack Compose con splash de 3 segu
 3. Pulsa `Subir foto` para agregar una nueva foto al feed.
 4. Cambia a `Chat`, escribe un mensaje y pulsa `Enviar`.
 
-## Ejecutar
 
-```powershell
-Set-Location "C:\5 Semestre\POO2\Semana 6, 22 de abril"
-.\gradlew.bat :app:assembleDebug
-```
-
-## Probar
-
-```powershell
-Set-Location "C:\5 Semestre\POO2\Semana 6, 22 de abril"
-.\gradlew.bat :app:testDebugUnitTest
-```
-
-## Vista rapida
-
-Usa el preview `AppPreview` en `MainActivity.kt` para revisar la interfaz sin ejecutar toda la app.
